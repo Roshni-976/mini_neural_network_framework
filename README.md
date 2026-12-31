@@ -54,7 +54,7 @@ mini-neural-network-framework/
 ### Run
 
 ```bash
-python mod10exe.py
+python framework.py
 ```
 
 ## What I Learned
